@@ -1,0 +1,3 @@
+Main-Class: Player
+Class-Path: library/jna-jpms-5.14.0.jar library/jna-platform-5.14.0.jar library/vlcj-4.8.3.jar library/vlcj-natives-4.8.3.jar library/slf4j-api-2.0.3.jar
+
